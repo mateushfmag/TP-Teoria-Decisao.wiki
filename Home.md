@@ -2,6 +2,6 @@
 
 Teste!
 
-`js
+```js
 const teste = 'teste'
-`
+```
